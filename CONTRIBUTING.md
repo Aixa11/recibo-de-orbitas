@@ -1,7 +1,3 @@
 # Contributing
 
-This repository is the public shop window.
-
-- Keep the thesis line and closing rules intact.  
-- Do not commit secrets.  
-- Prefer small, reviewable changes.
+This repository is a public shop window. Keep messaging aligned with the published thesis. Do not submit implementation detail, credentials, or operational controls here.

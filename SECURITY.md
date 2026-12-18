@@ -1,5 +1,5 @@
 # Security
 
-Report vulnerabilities privately to the maintainer (`Aixa11`) or via [gspace.ar](https://gspace.ar). Do not open a public issue with secrets or exploit detail.
+Report security concerns privately via [gspace.ar](https://gspace.ar) or the maintainer on GitHub. Do not open a public issue with sensitive detail.
 
-This repository contains no keys, mnemonics, or API tokens. Closing rules are defensive settlement semantics only.
+This repository holds public positioning materials only.

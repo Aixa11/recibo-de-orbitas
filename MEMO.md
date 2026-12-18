@@ -1,65 +1,25 @@
-# Memo — Orbital Receipt
+# Brief — Orbital Receipt
 
-**GSPACE** · Orbital Receipt (*Recibo de órbitas*)  
-**Subject:** Critical recurring layer — trust for recurring space use  
-**Stage:** Public thesis and architecture
+**GSPACE** · Orbital Receipt (*Recibo de órbitas*)
 
 ---
-
-## Line
 
 **The trust layer for recurring space use: every pass, every image, every minute of link—with an owner, a clock, and a receipt.**
 
 ---
 
-## Problem
+## Context
 
-Space capacity is already bought in a loop: the same orbits, repeated image orders, repeated minutes of link. That spend is familiar. What is missing is a receipt that remains trustworthy when the terrestrial path fails—and that a bank, insurer, or payment processor can reconcile the next day.
+Space capacity is purchased in a loop: orbits, imagery, minutes of link. What buyers and operators still lack is a durable trust surface for that recurrence—especially when terrestrial connectivity fails—and a way to reconcile use without exposing unnecessary operational detail.
 
-Transport of a transaction by satellite has been demonstrated. That proves carriage. It does not prove custody of an agreement, dispute handling, or a statement a financial operator can close.
+GSPACE is the technical filter for space-dependent infrastructure in the markets we serve: geointelligence, security, audits, and forensic reconstruction on systems the client owns and can share.
 
-Capital that knows North American and European defense stacks often lacks a clear view of Latin America: which technical practice is real, and which infrastructure, maritime, and space-resilience problems are already being solved on the ground.
+## Position
 
-## GSPACE
+Orbital Receipt sits between operators of space capacity and those who pay for recurring use. It is not a constellation pitch and not a valuation narrative. It is the middle layer that makes repeated space use attributable, timed, and reconcilable.
 
-GSPACE is the technical filter for that market.
-
-- Geointelligence and space-dependent infrastructure reading  
-- Space cybersecurity and audits  
-- Forensic reconstruction on systems the client owns and can share  
-- Commercial and open observation only  
-
-**Orbital Receipt** sits on the same line: critical recurring layer, now with fintech continuity.
-
-## Product
-
-| Layer | Role |
-| --- | --- |
-| Above | Who operates the satellite, sells the image, or sells the link |
-| Below | Who pays (port, energy, mining, PSP, wallet) |
-| Middle | The recurring agreement: on-chain settlement, receipt across a cut, freeze on incident |
-
-- Settlement: Cardano (preprod first).  
-- Orbital path: short signed message (hash, counter, quorum signature). No custody of value.  
-- Integrators: one API—create, claim, freeze, daily statement. KYC stays with them.
-
-### Closing rule
-
-1. Chain settles when the hash is accepted on-chain.  
-2. Pass attests when the hash is only in the pass registry.  
-3. Chain wins if the two disagree.  
-4. Incident freezes; only the original parties settle.
-
-## Positioning
-
-This is not a valuation narrative. It is the middle layer that makes repeated space use auditable and reconcilable—technical, secure, and recurring.
-
-Near-term commercial door: GSPACE diagnostics and audits.  
-Product path: public architecture → private implementation → design partner → statement API.
-
-## Scope of this document
-
-Public materials only. Implementation detail lives in the private workspace. No mainnet claim, no market coin, no constellation operation.
+Near-term commercial door: GSPACE diagnostics, security work, and audits.  
+Product development continues under private control.
 
 ## Contact
 
@@ -67,4 +27,4 @@ Public materials only. Implementation detail lives in the private workspace. No 
 
 ---
 
-*Positioning and architecture note. Not an offer of securities.*
+*Positioning note. Not an offer of securities.*
